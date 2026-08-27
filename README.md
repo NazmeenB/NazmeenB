@@ -1,5 +1,16 @@
-# 💫 About Me:
-🔭 I’m currently working on Data Analytics, Machine Learning, and Business Intelligence Projects<br><br>👯 I’m looking to collaborate on Data Analysis, SQL, Power BI, and Data Visualization Projects<br><br>🤝 I’m actively seeking Data Analyst, Business Intelligence, and Entry-Level Data Science opportunities<br><br>🌱 I’m currently learning Advanced SQL, Data Storytelling, and Machine Learning Techniques<br><br>💬 Ask me about Python, SQL, Power BI, Tableau, Excel, ETL, Machine Learning, and Data Visualization<br><br>⚡ Fun fact: I love discovering patterns in data and transforming them into actionable business insights.
+#👋 About Me
+
+I’m a data and technology enthusiast with a strong interest in Data Analytics, Data Science, Artificial Intelligence, and Machine Learning. I enjoy working with data to uncover meaningful patterns, solve business problems, and build data-driven solutions.
+
+🔹 Interested in: Data Analyst, Data Scientist, AI/ML, and Business Intelligence opportunities
+🔹 Working with: Python, SQL, Excel, Power BI, Tableau, and Machine Learning
+🔹 Areas of interest: Data Analysis, Data Visualization, Predictive Modeling, Business Intelligence, and AI/ML
+🔹 Currently improving: Advanced SQL, Machine Learning, Data Storytelling, and analytical problem-solving
+🔹 Projects: Building practical projects that combine data analysis, visualization, and machine learning to solve real-world problems
+
+I’m always interested in learning, building, and collaborating on projects involving data, analytics, AI, and machine learning.
+
+Turning data into insights and insights into solutions.
 
 
 ## 🌐 Socials:
