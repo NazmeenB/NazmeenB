@@ -1,4 +1,4 @@
-#👋 About Me
+👋 About Me
 
 I’m a data and technology enthusiast with a strong interest in Data Analytics, Data Science, Artificial Intelligence, and Machine Learning. I enjoy working with data to uncover meaningful patterns, solve business problems, and build data-driven solutions.
 
